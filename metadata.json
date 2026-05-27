@@ -1,0 +1,6 @@
+{
+  "name": "Stock Market Evaluation Dashboard",
+  "description": "An interactive stock evaluation dashboard planning Looker Studio displays and Google Sheets data automation scripts for NSE/BSE pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Overriding standard color mappings to adapt the applet seamlessly to the Professional Polish design rules */
+  --color-slate-950: #0B0E14;
+  --color-slate-900: #161B22;
+  --color-slate-850: #21262D;
+  --color-slate-800: #30363D;
+  --color-slate-700: #484F58;
+  --color-slate-600: #8B949E;
+  --color-slate-555: #8B949E;
+  --color-slate-500: #8B949E;
+  --color-slate-400: #8B949E;
+  --color-slate-300: #C9D1D9;
+  --color-slate-200: #F0F6FC;
+  --color-slate-100: #FFFFFF;
+
+  --color-sky-500: #58A6FF;
+  --color-sky-450: #58A6FF;
+  --color-sky-400: #58A6FF;
+  --color-sky-300: #79C0FF;
+  --color-sky-250: #79C0FF;
+
+  --color-indigo-505: #58A6FF;
+  --color-indigo-400: #58A6FF;
+
+  --color-emerald-400: #3FB950;
+  --color-emerald-500: #3FB950;
+  
+  --color-rose-400: #F85149;
+  --color-rose-500: #F85149;
+}
